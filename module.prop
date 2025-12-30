@@ -1,0 +1,6 @@
+id=remove_restrictions
+name=Remove User Restrictions
+version=v1.0
+versionCode=1
+author=Arkylin
+description=Automatically remove ColorOS user restrictions on boot
